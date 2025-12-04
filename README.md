@@ -1,4 +1,3 @@
-<img width="821" height="1280" alt="image" src="https://github.com/user-attachments/assets/da6367a1-98ee-456f-affd-6e88ed403edb" /># SIMULATION-OF-MEAN-AND-VARIANCE-USING-SCILAB
 
 ---
 Aim:
